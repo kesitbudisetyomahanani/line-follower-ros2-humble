@@ -24,7 +24,7 @@ if(BUILD_TESTING)
 endif()
 
 install(
-  DIRECTORY urdf launch
+  DIRECTORY urdf launch worlds
   DESTINATION share/${PROJECT_NAME}
 )
 
