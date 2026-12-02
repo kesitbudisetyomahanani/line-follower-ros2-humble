@@ -25,7 +25,7 @@ class SensorReader(Node):
                 10
             )
 
-        self.timer = self.create_timer(0.5, self.process_sensors)
+        self.timer = self.create_timer(0.05, self.process_sensors)
         self.get_logger().info('Sensor reader siap!')
 
     def sensor_callback(self, msg, sensor_id):
