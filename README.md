@@ -66,7 +66,7 @@ colcon build --symlink-install
 
 ```bash
 source install/setup.bash
-ros2 launch robot_description gazebo.launch.py
+ros2 launch robot_description full_simulation.launch.py
 ```
 
 Setelah launch dijalankan, simulasi Gazebo akan terbuka dan robot menjalankan sistem line follower.
