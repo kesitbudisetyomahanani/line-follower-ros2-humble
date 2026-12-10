@@ -105,6 +105,12 @@ Pengujian dilakukan dengan menjalankan simulasi robot pada Gazebo menggunakan RO
 
 Berdasarkan pengujian integrasi, robot berhasil mengikuti lintasan dari START hingga FINISH tanpa keluar dari jalur.
 
+## Video Demo
+
+Video demonstrasi simulasi robot Line Follower menggunakan ROS 2 Humble dan Gazebo Sim dapat ditonton melalui tautan berikut:
+
+[▶️ Tonton Video Demo Kelompok 5](https://youtu.be/EshhPRFI05U)
+
 ## Lisensi
 
 Proyek ini dibuat untuk keperluan pembelajaran dan tugas kelompok Robotika.
